@@ -1,0 +1,9 @@
+node_modules/
+.next/
+emails.db
+emails.db-journal
+emails.db-wal
+emails.db-shm
+.env.local
+*.log
+CLAUDE.md

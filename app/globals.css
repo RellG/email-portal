@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark theme is the only theme this private tool ships — it's used from one
+   machine on the LAN, so there's no light-mode audience to design for. */
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #0f1115;
+  color: #e5e7eb;
+}
+
+* {
+  scrollbar-color: #3a3f4d #161922;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
